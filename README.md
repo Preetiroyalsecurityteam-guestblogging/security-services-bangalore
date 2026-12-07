@@ -34,6 +34,8 @@ This repository is intended to share educational resources, professional insight
 
 **Location:** Bangalore, Karnataka, India
 
-**Topics:** Security Services, SEO, Manpower Supply, Facility Management, Warehouse Security, Event Security.                                                                                                                                                                                                                                                                                                                        ## Published Articles
+**Topics:** Security Services, SEO, Manpower Supply, Facility Management, Warehouse Security, Event Security.
+
+## Published Articles
 
 1. [Why Do Premium Restaurants Need Professional Bouncer Services for Guest Safety?](premium-restaurant-bouncer-services.md)
