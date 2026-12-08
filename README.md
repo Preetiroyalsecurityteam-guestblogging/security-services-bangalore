@@ -39,4 +39,4 @@ This repository is intended to share educational resources, professional insight
 ## Published Articles
 
 1. [Why Do Premium Restaurants Need Professional Bouncer Services for Guest Safety?](premium-restaurant-bouncer-services.md)
-2. 3. [What Makes Security Staffing Different for Indoor and Outdoor Events?](
+2. 3. [What Makes Security Staffing Different for Indoor and Outdoor Events?](https://github.com/Preetiroyalsecurityteam-guestblogging/security-services-bangalore/blob/41847387bddd9eada4e281a7c683d90334c4a8e4/event%20-%20security.md)
