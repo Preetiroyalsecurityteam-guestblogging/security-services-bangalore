@@ -41,4 +41,4 @@ This repository is intended to share educational resources, professional insight
 1. [Why Do Premium Restaurants Need Professional Bouncer Services for Guest Safety?](premium-restaurant-bouncer-services.md)
 2.  [What Makes Security Staffing Different for Indoor and Outdoor Events?](https://github.com/Preetiroyalsecurityteam-guestblogging/security-services-bangalore/blob/41847387bddd9eada4e281a7c683d90334c4a8e4/event%20-%20security.md)
 3. Why Banking Institutions Need Consistent Security Standards Across Branch Networks.(https://github.com/Preetiroyalsecurityteam-guestblogging/security-services-bangalore/blob/821f8b14768468d5ba98ad00fb1fac4207f2859b/Bank%20security.md)
-4. (business-rider-support-guide.md)
+4. (business-rider-support-guide.md)(https://github.com/Preetiroyalsecurityteam-guestblogging/security-services-bangalore/blob/943cdb82d503507bdb67ce6577bc5573eb1609bf/business-rider-support-guide.md)
