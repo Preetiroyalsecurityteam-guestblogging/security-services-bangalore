@@ -47,3 +47,4 @@ This repository is intended to share educational resources, professional insight
 7. e-commerce operations, logistics, or workforce management (https://github.com/Preetiroyalsecurityteam-guestblogging/security-services-bangalore/blob/b9d791ac2e8e68e575b3c019079f200029948515/e-commerce%20operations%2C%20logistics%2C%20or%20workforce%20management.md)
 8. [What Role Does Rider Documentation Play in Organising Corporate Delivery Operations?] (rider-documentation-corporate-delivery-operations.md)
 9. Banking Security and Audit Management(https://github.com/Preetiroyalsecurityteam-guestblogging/security-services-bangalore/blob/994f40853a9093ff828dbacb4c4d03abcfa9e0ac/bank-security-annual-audit-inspection.md)
+10. facility-management-budget-guide (https://github.com/Preetiroyalsecurityteam-guestblogging/security-services-bangalore/blob/f1465e930f888c741de156fdc549a4148cdce19f/facility-management-budget-guide.md)
