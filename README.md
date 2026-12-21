@@ -48,3 +48,4 @@ This repository is intended to share educational resources, professional insight
 8. [What Role Does Rider Documentation Play in Organising Corporate Delivery Operations?] (rider-documentation-corporate-delivery-operations.md)
 9. Banking Security and Audit Management(https://github.com/Preetiroyalsecurityteam-guestblogging/security-services-bangalore/blob/994f40853a9093ff828dbacb4c4d03abcfa9e0ac/bank-security-annual-audit-inspection.md)
 10. facility-management-budget-guide (https://github.com/Preetiroyalsecurityteam-guestblogging/security-services-bangalore/blob/f1465e930f888c741de156fdc549a4148cdce19f/facility-management-budget-guide.md)
+11. How Can Businesses Use Digital Attendance Systems to Improve Workforce Administration? (https://github.com/Preetiroyalsecurityteam-guestblogging/security-services-bangalore/blob/da36248397b54e3b4b6e836e03d4d9e7f2859284/digital-attendance-systems-workforce-administration.md)
